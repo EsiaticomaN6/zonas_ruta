@@ -447,7 +447,7 @@ function drawRoute(r,bnd,fit){
   if(fit) map.fitBounds(bnd.extend(pl.getBounds()).pad(.15));
 }
 async function loadRoute(c,cp,fit,bnd){
-  const link=`<a class="maplink" href="${gmapsUrl(c)}" target="_blank" rel="noopener">Abrir ruta en Google Maps ↗</a><a class="maplink" href="${wazeUrl(c)}" target="_blank" rel="noopener">Abrir ruta en Waze ↗</a>`;
+  const link=`<a class="maplink" href="${gmapsUrl(c)}" target="_blank" rel="noopener">Abrir ruta en Google Maps ↗</a>`;
   const show=r=>routeInfo(link);
   if(routeCache.has(cp)){const r=routeCache.get(cp);drawRoute(r,bnd,fit);show(r);return;}
   if(!fit){routeInfo('<span style=\'color:var(--mut)\'>Toca <b>Ver</b> para calcular el km exacto por calle.</span>'+link);return;}
