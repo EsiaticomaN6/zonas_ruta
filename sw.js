@@ -1,4 +1,4 @@
-const CACHE = 'janova-zonas-v30';
+const CACHE = 'janova-zonas-v32';
 const TILES = 'janova-tiles-v1';
 const MAX_TILES = 600;
 const SHELL = [
